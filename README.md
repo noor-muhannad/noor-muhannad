@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://noor-muhannad.github.io/"><img src="assets/header.svg" width="100%" alt="Noor Muhannad Ahmed · AI & Cybersecurity Researcher"></a>
+<a href="https://noor-muhannad.github.io/"><img src="assets/header-v2.svg" width="100%" alt="Noor Muhannad Ahmed · AI & Cybersecurity Researcher"></a>
 
 <p>
 <a href="https://noor-muhannad.github.io/"><img src="https://img.shields.io/badge/Portfolio-noor--muhannad.github.io-8f86ff?style=for-the-badge&labelColor=14123a" alt="Portfolio"></a>
@@ -28,16 +28,16 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-guardsuite.svg" width="100%" alt="GuardSuite XDR"></a></td>
-<td width="50%"><a href="https://github.com/noor-muhannad/DNSGuard"><img src="assets/card-dnsguard.svg" width="100%" alt="DNSGuard"></a></td>
+<td width="50%"><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-guardsuite-v2.svg" width="100%" alt="GuardSuite XDR"></a></td>
+<td width="50%"><a href="https://github.com/noor-muhannad/DNSGuard"><img src="assets/card-dnsguard-v2.svg" width="100%" alt="DNSGuard"></a></td>
 </tr>
 <tr>
-<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-enki.svg" width="100%" alt="ENKI"></a></td>
-<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-ninurta.svg" width="100%" alt="NINURTA"></a></td>
+<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-enki-v2.svg" width="100%" alt="ENKI"></a></td>
+<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-ninurta-v2.svg" width="100%" alt="NINURTA"></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/noor-muhannad/ather-site"><img src="assets/card-ather.svg" width="100%" alt="ATHER"></a></td>
-<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-aegisfm.svg" width="100%" alt="AegisFM"></a></td>
+<td><a href="https://github.com/noor-muhannad/ather-site"><img src="assets/card-ather-v2.svg" width="100%" alt="ATHER"></a></td>
+<td><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-aegisfm-v2.svg" width="100%" alt="AegisFM"></a></td>
 </tr>
 </table>
 
