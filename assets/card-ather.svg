@@ -9,7 +9,7 @@
 <rect x="291" y="26" width="121" height="24" rx="12" fill="#ffc04d" fill-opacity=".16"/>
 <circle class="dot" cx="303" cy="38" r="3.5" fill="#ffc04d"/>
 <text x="311" y="42" class="t" font-size="12" font-weight="600" fill="#ffc04d">In development</text>
-<text x="28" y="96" class="t" font-size="26" font-weight="800" fill="#ffffff">ATHER</text><text x="108" y="96" class="t" font-size="18" fill="#ff4d7e">أثَر</text>
+<text x="28" y="96" class="t" font-size="26" font-weight="800" fill="#ffffff">ATHER</text><text x="412" y="96" class="t" font-size="22" font-weight="600" fill="#ff4d7e" direction="rtl" text-anchor="start">أثَر</text>
 <text x="28" y="122" class="t" font-size="14" fill="#b9b5dc">AI digital forensics that checks images, audio and</text><text x="28" y="143" class="t" font-size="14" fill="#b9b5dc">video for signs of manipulation.</text>
 <g class="fl" style="animation-delay:0.0s"><rect x="28" y="190" width="69" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="36" y="205" class="m" font-size="11" fill="#e6e3ff">evidence</text></g><text x="101.8" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:0.45s"><rect x="112.8" y="190" width="128" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="120.8" y="205" class="m" font-size="11" fill="#e6e3ff">image·audio·video</text></g><text x="246.0" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:0.9s"><rect x="257.0" y="190" width="56" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="265.0" y="205" class="m" font-size="11" fill="#e6e3ff">report</text></g>
 <text x="28" y="228" class="m" font-size="10.5" fill="#8f86ff">Deep learning · on-device</text>

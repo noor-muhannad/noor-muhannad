@@ -21,7 +21,7 @@
   </style>
   <g clip-path="url(#c)">
     <rect width="1200" height="320" fill="url(#bg)"/>
-    <g stroke="#8f86ff" stroke-opacity=".18">
+    <g fill="none" stroke="#8f86ff" stroke-opacity=".18">
       <path d="M60 40L180 90L300 60L420 120M180 90L240 200L380 240M520 30L640 80L700 30M640 80L760 140M90 260L200 280L320 300"/>
     </g>
     <g fill="#b3abff">
