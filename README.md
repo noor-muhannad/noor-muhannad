@@ -44,7 +44,7 @@
 <sub>ENKI, NINURTA and AegisFM code is private — demo on request.</sub>
 
 <details>
-<summary><b>➕ 22 more systems, studies and apps</b></summary>
+<summary><b>➕ 25 more systems, studies and apps</b></summary>
 
 <br>
 
@@ -70,6 +70,7 @@
 | Apps | YouTube subscriptions feed | Latest videos from all your subscriptions on one page, with filters and search, no API key | Built |
 | Apps | AI Security Advisor | Malware family name in, structured threat report out (Claude API) | Built |
 | Apps | Amo Mousa · عمو موسى | UI and brand for a teacher's learning platform | Live · client project |
+| Personal | Watar · وَتَر · Fatoona · فتونة · Ivy · إيفي | Violin-learning app, habit tracker, and a plant-care app with a physics-inspired watering engine | Personal apps |
 | Teaching | [Ransomware detection course](https://github.com/noor-muhannad/noor-ransomware-course) | 10 university lectures on 1D-CNN + DistilBERT ransomware detection | Public |
 | Teaching | [Entrepreneurship course](https://github.com/noor-muhannad/noor-entrepreneurship-course) · [Digital forensics deck](https://github.com/noor-muhannad/digital-forensics-step-by-step) | Free material for students | Public |
 
