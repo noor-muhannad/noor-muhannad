@@ -28,7 +28,7 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://noor-muhannad.github.io/#systems"><img src="assets/card-guardsuite-v2.svg" width="100%" alt="GuardSuite XDR"></a></td>
+<td width="50%"><a href="https://github.com/noor-muhannad/guardsuite-xdr"><img src="assets/card-guardsuite-v2.svg" width="100%" alt="GuardSuite XDR"></a></td>
 <td width="50%"><a href="https://github.com/noor-muhannad/DNSGuard"><img src="assets/card-dnsguard-v2.svg" width="100%" alt="DNSGuard"></a></td>
 </tr>
 <tr>
@@ -93,9 +93,9 @@
 
 | | Paper | Venue |
 |:-:|---|---|
-| ✅ | **A Hybrid Deep Learning Approach for Ransomware Detection Using 1D-CNN and DistilBERT** | FiCloud 2026 · Granada · *IEEE Xplore* |
+| ✅ | **A Hybrid Deep Learning Approach for Ransomware Detection Using 1D-CNN and DistilBERT** | FiCloud 2026 · Granada · *IEEE Xplore* · [DOI](https://doi.org/10.1109/FiCloud70576.2026.00075) |
 | 🎤 | **A Two-Stage Hybrid DistilBERT–CNN Framework for Malware Detection and Multi-Class Categorization on the BODMAS Dataset** | ICSPIS 2026 · Dubai · *presented* |
-| 🗼 | **Malware Families as Dynamical Systems: Why Drift Detection Outperforms Feature-Space Forecasting** | MDOA 2026 · Paris · *accepted* |
+| ✅ | **Malware Families as Dynamical Systems: Why Drift Detection Outperforms Feature-Space Forecasting** | MDOA 2026 · Paris · *E3S Web of Conferences* · [DOI](https://doi.org/10.1051/e3sconf/202676202005) |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
