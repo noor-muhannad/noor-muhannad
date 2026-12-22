@@ -78,6 +78,17 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## ✨ Interactive pages
+
+| Security & forensics | Engineering | More |
+|---|---|---|
+| [Anatomy of Ransomware](https://noor-muhannad.github.io/pages/anatomy-of-ransomware.html) | [Software Factory](https://noor-muhannad.github.io/pages/software-factory.html) | [Sand to Silicon](https://noor-muhannad.github.io/pages/sand-to-silicon.html) |
+| [Protect Your Accounts](https://noor-muhannad.github.io/pages/protect-your-accounts.html) | [Developer Radar](https://noor-muhannad.github.io/pages/developer-radar.html) | [Weekly Planner](https://noor-muhannad.github.io/pages/weekly-planner.html) |
+| [Digital Forensics, Step by Step](https://noor-muhannad.github.io/pages/digital-forensics-step-by-step.html) | [Python Libraries for Real-World Work](https://noor-muhannad.github.io/pages/python-libraries.html) | |
+| [Strix & PentAGI Roadmap](https://noor-muhannad.github.io/pages/strix-pentagi-roadmap.html) | | |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## 📄 Research
 
 | | Paper | Venue |
